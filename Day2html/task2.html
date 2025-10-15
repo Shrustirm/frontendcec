@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>document</title>
+</head>
+<body>
+    <h1>RESTORING RATING FORM</h1>
+        <form action="/Submit"method="POST">
+        <label for="name"><b>Name:</b></label><br/><br/>
+        <input type="text"id="name" name="name" required /><br/><br/>
+        <label for="email"><b>Email:</b></label><br/><br/>
+        <input type="email"id="email" name="email" required /><br><br>
+    <h3> How would you rate the restoring ?</h3>   
+        <input type="radio"id="Excellent"name="rating"value="Excellent">
+        <label for="Excellent">Excellent</label><br/><br/>
+        <input type="radio"id="good"name="rating"value="good">
+        <label for="good">good</label><br/><br/>
+        <input type="radio"id="average"name="rating"value="average">
+        <label for="average">average</label><br/><br/>
+        <input type="radio"id="poor"name="rating"value="poor">
+        <label for="poor">poor</label><br/><br/>
+        <input type="radio"id="very poor"name="rating"value="very poor">
+        <label for="very poor">very poor</label><br/><br/>
+    <h3>Comments:</h3>    
+        <input type="text"id="comments" name="comments" required /><br/><br/>
+    <h3>Would you recommend this service ?</h3> 
+        <label for="Yes">Yes</label>
+        <input type="radio"id="Yes"name="option"value="Yes">
+        <label for="No">No</label>
+        <input type="radio"id="No"name="option"value="No"><br/><br/>
+    <h3>Are there any additional suggestions ?</h3>
+        <input type="text"id="suggestions" name="suggestions" required /><br/><br/>
+        <input type="submit" value="Submit"/><br><br>
+        <style>
+            body{
+                background-color:azure;
+                font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+                text-align:left;
+            }
+            input[type="submit"] {
+                background-color: blue;
+                color: aliceblue;
+            }
+            /* only in comment box styling*/
+            textarea{
+                width: 50%;
+                padding: 30px;
+
+            }
+        </style>
+
+
+
+
+
+
+
+
+
+  
+
+
+
+
+
+    
+</body>
+</html>

@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=<>, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="forms.css">
+</head>
+<body>
+    <h1>Basic form</h1>
+    <form action="/submit"method="POST">
+        <label for="name">Name:</label>
+        <input type="text"id="name" name="name" required /><br><br>
+        <label for="email">Email:</label>
+        <input type="email"id="email" name="email" required /><br><br>
+        <label for="male">Male</label>
+        <input type="radio"id="male"name="gender"value="male"><br><br>
+        <label for="female">Female</label>
+        <input
+               type="radio"
+               id="female"
+               name="gender"
+               value="female"
+               /><br/><br/>
+               <h3>Terms and conditions</h3>
+               <label>
+                <input type="checkbox" name="terms" required /> I agree to the terms and conditions
+               </label>
+               <br/><br/>
+               <label for="department">department</label>
+               <select id="department"name="departmnt">
+                <option value="ISE">ISE</option>
+                <option value="CSE">CSE</option>
+                <option value="ME">ME</Aoption>
+                <option value="CIV">CIV</option>
+                <option value="AI&ML">AI&ML</option></select
+                ><br/><br/>
+                <label for="password">password:</label>
+                <input type="password" id="password" name="password" required
+                ><br/><br/> 
+                <label for="birthday">birthday:</label>
+                <input type="date" id="birthday" name="birthday" required><br/><br/>
+                <textarea>description</textarea><br/><br/>
+                <label for="video">upload video</label>
+                <input type="file" name="video" id="video" accept="video" ><br/><br/>
+                <label for="pdf" >upload video</label>
+                <input type="file" name="pdf" id="pdf" accept="application/pdf" ><br/><br/>
+                <label for="doc">upload doc</label>
+                <input type="file" name="doc" id="doc" accept="application/doc" ><br/><br/>
+                <label for="rating" >give your rating</label>
+                <input type="range" name="range" id="range" mim="0" max="100"><br/><br/>
+                <label for="color">give your rating</label>
+                <input type="color" name="color" id="color" mim="0" max="100"><br/><br/>
+                <label for="color">colour</label>  
+                <input type="color" name="color" id="color"/><br/><br/>  
+                
+        
+             </select>
+        <input type="submit" value="submit"/><br><br>
+        <button type="reset">reset</button>
+    </form>
+</body>
+</html>
